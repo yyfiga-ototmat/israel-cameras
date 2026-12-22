@@ -57,7 +57,7 @@ section[id]{scroll-margin-top:84px}
     <a href="#shop" data-cat="התקנה" data-tip="התקנת מצלמות, נקודות חשמל וביקורי טכנאי">התקנה ושירות</a>
     <a href="#about" data-tip="מי אנחנו ומה מייחד אותנו">קצת עלינו</a>
     <a href="#how" data-tip="ארבעה צעדים, מהבחירה ועד ההתקנה">איך אנחנו עובדים</a>
-    <a href="#meet" data-tip="פגישה של 30 דקות להתאמת פתרון">צור קשר</a>
+    <a href="#meet" data-tip="השאירו פרטים או קבעו פגישת התאמה אישית">צור קשר</a>
   </nav>
   <button class="ib" id="searchBtn" aria-label="חיפוש" data-tip="חיפוש מוצר או שירות">🔍</button>
   <button class="btn dark" id="cartBtn" data-tip="המוצרים שבחרת והסכום כולל מע״מ">🛒 <span class="lbl">הסל </span>(<span id="count">0</span>)</button>
@@ -123,7 +123,7 @@ section[id]{scroll-margin-top:84px}
   <p class="lead">אנחנו חנות לציוד אבטחה ותקשורת עם צוות התקנה משלנו. מוכרים מצלמות, מערכי הקלטה וציוד רשת, ומתקינים אותם אצלכם, מההתאמה הראשונה ועד שהכול עובד כמו שצריך.</p>
   <div class="pts">
     <div class="pt"><b>מקצועיות</b><span>טכנאים מנוסים, ציוד מיצרנים מוכרים, ועבודה מסודרת: חיווט נקי, בדיקת תקינות והדרכה בסוף ההתקנה. נקודות חשמל מבוצעות בידי חשמלאי מוסמך.</span></div>
-    <div class="pt"><b>שירות אישי</b><span>מתחילים בפגישה קצרה שבה מבינים מה אתם צריכים, ומקבלים הצעת מחיר מדויקת במייל. בלי הפתעות ובלי לשלם על מה שלא צריך.</span></div>
+    <div class="pt"><b>שירות אישי</b><span>מתחילים בפגישת התאמה אישית שבה מבינים מה אתם צריכים, ומקבלים הצעת מחיר מדויקת במייל. בלי הפתעות ובלי לשלם על מה שלא צריך.</span></div>
     <div class="pt"><b>אחריות וליווי</b><span>12 חודשים אחריות על העבודה, אחריות יצרן על הציוד, וטכנאי שמגיע לביקור שירות כשצריך. שירות בירושלים ובמרכז.</span></div>
   </div>
 </div></section>
@@ -146,7 +146,7 @@ section[id]{scroll-margin-top:84px}
   <h2>איך אנחנו עובדים</h2>
   <div class="steps">
     <div class="step"><b>בוחרים</b><span>מוסיפים לסל או משאירים פנייה</span></div>
-    <div class="step"><b>נפגשים</b><span>30 דקות להבין מה צריך</span></div>
+    <div class="step"><b>נפגשים</b><span>פגישת התאמה אישית להבין מה צריך</span></div>
     <div class="step"><b>מאשרים</b><span>הצעת מחיר במייל, אישור בלחיצה</span></div>
     <div class="step"><b>מתקינים</b><span>טכנאי מגיע, בדרך כלל תוך 3–7 ימי עבודה</span></div>
   </div>
@@ -194,8 +194,8 @@ section[id]{scroll-margin-top:84px}
 footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:14px}
 </style>
 <section class="meet" id="meet"><div class="wrap"><div class="box contact">
-  <div class="ct"><h2>צור קשר</h2><p>השאירו פרטים ונחזור אליכם, או קבעו פגישה של 30 דקות והתאמת פתרון.</p></div>
-  <div class="ctas"><button class="btn" id="contactBtn" type="button">✉️ ליצירת קשר</button><a class="btn light" href="https://cal.com/israel-figa-qgk1pt/30min" target="_blank" rel="noopener">📅 לקביעת פגישה</a></div>
+  <div class="ct"><h2>צור קשר</h2><p>השאירו פרטים ונחזור אליכם, או קבעו פגישת התאמה אישית ונתאים לכם את הפתרון.</p></div>
+  <div class="ctas"><button class="btn" id="contactBtn" type="button">✉️ ליצירת קשר</button><a class="btn light" href="https://cal.com/israel-figa-qgk1pt/30min" target="_blank" rel="noopener">📅 לקביעת פגישת התאמה</a></div>
 </div></div></section>
 <style>
 .ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
@@ -205,14 +205,13 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-s
 .cmodal .shade{position:absolute;inset:0;background:rgba(15,42,67,.55)}
 .cbox{position:relative;background:#fff;border-radius:20px;width:min(640px,100%);max-height:92vh;overflow:auto;padding:22px 18px 18px;border-top:5px solid var(--amber);box-shadow:0 24px 60px rgba(15,42,67,.35)}
 .cbox h2{font-size:24px;margin-bottom:4px;padding-inline-end:44px}
-.cbox .sub{color:var(--muted);margin:0 0 12px;font-size:15px}
+.cbox .sub{padding-inline-end:44px;color:var(--muted);margin:0 0 12px;font-size:15px}
 .cclose{position:absolute;top:12px;inset-inline-end:12px}
 </style>
 <div class="cmodal" id="cmodal" role="dialog" aria-modal="true" aria-label="יצירת קשר">
   <div class="shade" id="cshade"></div>
   <div class="cbox">
     <button class="q cclose" id="cclose" aria-label="סגירה" type="button">✕</button>
-    <h2>ליצירת קשר</h2>
     <p class="sub">השאירו פרטים ונחזור אליכם בהקדם.</p>
     <div id="cform"></div>
   </div>
